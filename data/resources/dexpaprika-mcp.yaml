@@ -1,0 +1,30 @@
+id: dexpaprika-mcp
+name: DexPaprika MCP
+url: https://github.com/coinpaprika/dexpaprika-mcp
+category: onchain
+publisher: CoinPaprika
+publisher_relation: official
+description: 'MCP server for on-chain DEX data across 30+ chains: token search, pool liquidity and volume,
+  OHLCV and indicators (RSI, MACD). Open source (MIT), npm package dexpaprika-mcp, hosted endpoint at
+  mcp.dexpaprika.com/streamable-http.'
+description_ko: '30개 이상의 블록체인에서 온체인 DEX 데이터를 조회하는 MCP 서버. 토큰 검색, 풀 유동성·거래량, OHLCV, 지표(RSI, MACD). MIT 오픈소스,
+  npm 패키지 dexpaprika-mcp, 호스팅 엔드포인트 mcp.dexpaprika.com/streamable-http.'
+korea_relevance: Global tool, not Korea-specific. Useful next to KRW market data, since the same publisher's
+  CoinPaprika API lists Bithumb KRW pairs.
+ai_utility: Read-only DEX data for agents without writing API glue. Tool output includes third-party token
+  names and symbols, so treat it as untrusted input.
+interfaces:
+- mcp
+capabilities:
+- public-read
+risk_class: R0
+auth: none
+cost: freemium
+license: MIT
+terms_url: https://dexpaprika.com/api/pricing
+status: active
+last_verified_at: '2026-12-15'
+evidence_urls:
+- https://github.com/coinpaprika/dexpaprika-mcp
+- https://docs.dexpaprika.com
+- https://api.coinpaprika.com/v1/exchanges/bithumb

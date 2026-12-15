@@ -16,7 +16,7 @@
 
 [English](README.md) · 이 파일은 `data/`에서 자동 생성됩니다. 직접 수정하지 마세요.
 
-**26개 항목** · 독립 19 · 메인테이너 관계 7 · active 23 · watch 3 · 스냅샷 2026-07-14
+**27개 항목** · 독립 20 · 메인테이너 관계 7 · active 24 · watch 3 · 스냅샷 2026-12-15
 
 ## 읽는 법
 
@@ -130,6 +130,9 @@
 ## 온체인 & 지갑 도구
 
 한국 시장과 관련된 온체인 인프라 및 에이전트 도구.
+
+- **[DexPaprika MCP](https://github.com/coinpaprika/dexpaprika-mcp)** — 30개 이상의 블록체인에서 온체인 DEX 데이터를 조회하는 MCP 서버. 토큰 검색, 풀 유동성·거래량, OHLCV, 지표(RSI, MACD). MIT 오픈소스, npm 패키지 dexpaprika-mcp, 호스팅 엔드포인트 mcp.dexpaprika.com/streamable-http.<br>
+  <sub>`R0 · 공개 읽기` · 공식 · CoinPaprika · mcp · freemium · MIT · 검증 2026-12-15 · [약관](https://dexpaprika.com/api/pricing)</sub>
 
 - **[Kaia](https://github.com/kaiachain/kaia)** — 클레이튼(카카오 Ground X) × 핀시아 합병으로 만들어진 퍼블릭 EVM 호환 L1 블록체인. 아카이브된 klaytn/klaytn 저장소의 현행 후속. _아카이브된 klaytn/klaytn 저장소를 대체(2024-08 아카이브)._<br>
   <sub>`R0 · 공개 읽기` · 공식 · Kaia Foundation · json · free · LGPL-3.0 · 검증 2026-07-14</sub>
