@@ -16,7 +16,7 @@ Maintained by the [Mossland](https://moss.land) ecosystem, which also publishes 
 
 [한국어](README.ko.md) · This file is generated from `data/` — do not edit by hand.
 
-**26 resources** · independent 19 · maintainer-affiliated 7 · active 23 · watch 3 · snapshot 2026-07-14
+**27 resources** · independent 20 · maintainer-affiliated 7 · active 24 · watch 3 · snapshot 2026-12-15
 
 ## How to read this list
 
@@ -130,6 +130,9 @@ Official grounding data on registered operators and market structure — useful 
 ## On-Chain & Wallet Tooling
 
 Korean-market-relevant on-chain infrastructure and agent tooling.
+
+- **[DexPaprika MCP](https://github.com/coinpaprika/dexpaprika-mcp)** — MCP server for on-chain DEX data across 30+ chains: token search, pool liquidity and volume, OHLCV and indicators (RSI, MACD). Open source (MIT), npm package dexpaprika-mcp, hosted endpoint at mcp.dexpaprika.com/streamable-http.<br>
+  <sub>`R0 · public-read` · official · CoinPaprika · mcp · freemium · MIT · verified 2026-12-15 · [terms](https://dexpaprika.com/api/pricing)</sub>
 
 - **[Kaia](https://github.com/kaiachain/kaia)** — Public EVM-compatible L1 blockchain formed by the Klaytn (Kakao's Ground X) × Finschia merger. Kaia is the active successor to the archived klaytn/klaytn repository. _Replaces the archived klaytn/klaytn repo (archived 2024-08)._<br>
   <sub>`R0 · public-read` · official · Kaia Foundation · json · free · LGPL-3.0 · verified 2026-07-14</sub>
