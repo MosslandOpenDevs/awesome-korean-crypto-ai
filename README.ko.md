@@ -1,18 +1,21 @@
 # Awesome Korean Crypto × AI
 
 <!-- opendevs-badges:start -->
+[![Lifecycle: Archive](https://img.shields.io/badge/Lifecycle-Archive-6b7280?style=flat)](MAINTAINERS.md#lifecycle)
 [![CI](https://github.com/MosslandOpenDevs/awesome-korean-crypto-ai/actions/workflows/quality.yml/badge.svg)](https://github.com/MosslandOpenDevs/awesome-korean-crypto-ai/actions/workflows/quality.yml)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-64748b?style=flat)](LICENSE)
 <!-- opendevs-badges:end -->
 
 [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
-[![health](https://github.com/MosslandOpenDevs/awesome-korean-crypto-ai/actions/workflows/health.yml/badge.svg)](https://github.com/MosslandOpenDevs/awesome-korean-crypto-ai/actions/workflows/health.yml)
+
+> [!NOTE]
+> **유지보수 종료 (2026년 12월).** 이 카탈로그는 최종 참고 스냅샷으로 보존하며 더 이상 추가나 수정 요청을 받지 않습니다. 전체 26개 항목의 최종 검증일은 모두 `2026-07-14`로 기록되어 있으며(`v0.2.0` 이후 카탈로그 데이터 변경 없음), 이후 링크나 프로젝트 상태가 달라졌을 수 있으니 이용 전 각 리소스를 직접 확인해 주세요. 자세한 내용은 [MAINTAINERS.md](MAINTAINERS.md#lifecycle)를 참고하세요.
 
 > 한국 암호화폐 × AI 리소스를 **검증 가능한** 형태로 모은 카탈로그 — LLM과 에이전트가 바로 연결할 수 있는 채널·도구·MCP 서버·데이터셋·매크로 피드·애그리게이터.
 
 한국 암호화폐 시장은 (KOSPI ↔ BTC, 김치 프리미엄, BOK·KOSIS 매크로 피드, 거대한 유튜브·텔레그램 생태계 등) 고유의 리듬을 갖지만 영어권 도구와 LLM에는 거의 보이지 않습니다. 이 목록은 그 격차를 메우는 리소스를 정리합니다. 모든 항목은 사실 확인을 거쳐 검증 날짜와 근거 링크를 달고, 실행 **위험 등급**(R0–R3)으로 분류되어 — 에이전트가 라이브 키에 연결하기 전에 각 리소스가 무엇을 *할 수 있는지* 알 수 있습니다.
 
-이 목록은 일부 항목을 직접 발행하기도 하는 [Mossland](https://moss.land) 생태계가 관리합니다. 해당 항목은 `maintainer`로 표시하고 투명성을 위해 [이해관계 공개](#메인테이너-관계-리소스--이해관계-공개) 섹션에 모았습니다.
+이 목록은 일부 항목을 직접 발행하기도 하는 [Mossland](https://moss.land) 생태계가 관리했습니다. 해당 항목은 `maintainer`로 표시하고 투명성을 위해 [이해관계 공개](#메인테이너-관계-리소스--이해관계-공개) 섹션에 모았습니다.
 
 [English](README.md) · 이 파일은 `data/`에서 자동 생성됩니다. 직접 수정하지 마세요.
 
@@ -170,8 +173,12 @@
 
 ## Contributing
 
-항목은 `data/resources/`에 리소스당 YAML 파일 하나로 추가합니다. 형식과 규칙은 [CONTRIBUTING.md](CONTRIBUTING.md)를 참고하세요. 모든 항목에는 근거 URL과 검증 날짜가 필요하며, CI가 스키마·중복·생성 결과를 검사합니다.
+기여 접수가 종료되어 이슈와 PR은 더 이상 검토하지 않습니다. 카탈로그 메타데이터는 [CC0 1.0](LICENSE)로 배포되므로 독립적으로 포크하여 유지보수할 수 있습니다. 데이터 구조와 빌드 방법은 [CONTRIBUTING.md](CONTRIBUTING.md)를 참고하세요.
 
 ## License
 
 카탈로그 메타데이터는 [CC0 1.0](LICENSE)로 배포됩니다. **CC0는 이 목록의 메타데이터에만 적용되며, 링크된 외부 콘텐츠·소프트웨어·데이터에는 적용되지 않습니다** — 각 리소스의 라이선스·약관을 따르세요.
+
+---
+
+작성 방식: **AI 보조 · 발행 전 사람 검토 예정** (2026년 12월 유지보수 종료 편집에 한함 · 카탈로그 항목은 재검증하지 않음) · [AI 생성 콘텐츠 표시 정책 v1.0](https://github.com/mossland/Disclosure-and-Materials/blob/main/disclosures/2026/2026-09-16_ai-content-labelling-policy.md)
