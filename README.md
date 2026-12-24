@@ -181,4 +181,4 @@ The catalog metadata is released under [CC0 1.0](LICENSE). **CC0 covers only thi
 
 ---
 
-Authoring: **AI-assisted · human review pending before publication** (December 2026 maintenance-closure edits only; catalog entries were not re-verified) · [AI-Generated Content Labelling Policy v1.0](https://github.com/mossland/Disclosure-and-Materials/blob/main/disclosures/2026/2026-09-16_ai-content-labelling-policy.md)
+Authoring: **AI-assisted · human-reviewed** (December 2026 maintenance-closure edits only; catalog entries were not re-verified) · [AI-Generated Content Labelling Policy v1.0](https://github.com/mossland/Disclosure-and-Materials/blob/main/disclosures/2026/2026-09-16_ai-content-labelling-policy.md)

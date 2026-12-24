@@ -329,7 +329,7 @@ def build_readme(resources, categories, today: str, ko: bool) -> str:
         L.append("---")
         L.append("")
         L.append(
-            f"작성 방식: **AI 보조 · 발행 전 사람 검토 예정** "
+            f"작성 방식: **AI 보조 · 사람 검토** "
             f"(2026년 12월 유지보수 종료 편집에 한함 · 카탈로그 항목은 재검증하지 않음) · "
             f"[AI 생성 콘텐츠 표시 정책 v1.0]({POLICY_URL})"
         )
@@ -346,7 +346,7 @@ def build_readme(resources, categories, today: str, ko: bool) -> str:
         L.append("---")
         L.append("")
         L.append(
-            f"Authoring: **AI-assisted · human review pending before publication** "
+            f"Authoring: **AI-assisted · human-reviewed** "
             f"(December 2026 maintenance-closure edits only; catalog entries were not re-verified) · "
             f"[AI-Generated Content Labelling Policy v1.0]({POLICY_URL})"
         )

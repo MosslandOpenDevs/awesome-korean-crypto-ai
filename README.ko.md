@@ -181,4 +181,4 @@
 
 ---
 
-작성 방식: **AI 보조 · 발행 전 사람 검토 예정** (2026년 12월 유지보수 종료 편집에 한함 · 카탈로그 항목은 재검증하지 않음) · [AI 생성 콘텐츠 표시 정책 v1.0](https://github.com/mossland/Disclosure-and-Materials/blob/main/disclosures/2026/2026-09-16_ai-content-labelling-policy.md)
+작성 방식: **AI 보조 · 사람 검토** (2026년 12월 유지보수 종료 편집에 한함 · 카탈로그 항목은 재검증하지 않음) · [AI 생성 콘텐츠 표시 정책 v1.0](https://github.com/mossland/Disclosure-and-Materials/blob/main/disclosures/2026/2026-09-16_ai-content-labelling-policy.md)
