@@ -1,18 +1,21 @@
 # Awesome Korean Crypto × AI
 
 <!-- opendevs-badges:start -->
+[![Lifecycle: Archive](https://img.shields.io/badge/Lifecycle-Archive-6b7280?style=flat)](MAINTAINERS.md#lifecycle)
 [![CI](https://github.com/MosslandOpenDevs/awesome-korean-crypto-ai/actions/workflows/quality.yml/badge.svg)](https://github.com/MosslandOpenDevs/awesome-korean-crypto-ai/actions/workflows/quality.yml)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-64748b?style=flat)](LICENSE)
 <!-- opendevs-badges:end -->
 
 [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
-[![health](https://github.com/MosslandOpenDevs/awesome-korean-crypto-ai/actions/workflows/health.yml/badge.svg)](https://github.com/MosslandOpenDevs/awesome-korean-crypto-ai/actions/workflows/health.yml)
+
+> [!NOTE]
+> **Maintenance ended (December 2026).** This catalog is preserved as a final reference snapshot and no longer accepts additions or updates. All 26 entries record `2026-07-14` as their last verification date (catalog data unchanged since `v0.2.0`), so links and project status may have changed since — check each resource independently before use. See [MAINTAINERS.md](MAINTAINERS.md#lifecycle).
 
 > A **verifiable** catalog of Korean crypto × AI resources — channels, tools, MCP servers, datasets, macro feeds, and aggregators that LLMs and agents can plug into.
 
 The Korean crypto market has its own cadence (KOSPI ↔ BTC, the kimchi premium, BOK/KOSIS macro feeds, a large YouTube + Telegram ecosystem) but is largely invisible to English-language tools and LLMs. This list maps the resources that close that gap. Every entry is fact-checked, carries a verification date and evidence links, and is tagged with an execution **risk class** (R0–R3) so an agent knows what a resource can *do* before it touches a live key.
 
-Maintained by the [Mossland](https://moss.land) ecosystem, which also publishes some of the listed resources — those are marked `maintainer` and collected under [Disclosures](#maintainer-affiliated-resources--disclosures) for transparency.
+Previously maintained by the [Mossland](https://moss.land) ecosystem, which also publishes some of the listed resources — those are marked `maintainer` and collected under [Disclosures](#maintainer-affiliated-resources--disclosures) for transparency.
 
 [한국어](README.ko.md) · This file is generated from `data/` — do not edit by hand.
 
@@ -170,8 +173,12 @@ Korean-language crypto / blockchain news outlets.
 
 ## Contributing
 
-Add a resource as one YAML file under `data/resources/`. See [CONTRIBUTING.md](CONTRIBUTING.md) for the format and rules. Every entry needs evidence URLs and a verification date; CI checks schema, duplicates, and generated-output drift.
+Contributions are closed; issues and pull requests are no longer reviewed. Because the catalog metadata is released under [CC0 1.0](LICENSE), you are welcome to fork and maintain it independently. See [CONTRIBUTING.md](CONTRIBUTING.md) for the data layout and build steps.
 
 ## License
 
 The catalog metadata is released under [CC0 1.0](LICENSE). **CC0 covers only this list's metadata, not the linked external content, software, or data** — each resource is governed by its own license and terms.
+
+---
+
+Authoring: **AI-assisted · human-reviewed** (December 2026 maintenance-closure edits only; catalog entries were not re-verified) · [AI-Generated Content Labelling Policy v1.0](https://github.com/mossland/Disclosure-and-Materials/blob/main/disclosures/2026/2026-09-16_ai-content-labelling-policy.md)

@@ -1,5 +1,8 @@
 # Contributing
 
+> [!NOTE]
+> **Contributions are closed (December 2026).** Maintenance of this repository has ended and issues or pull requests are no longer reviewed. The layout and build instructions below are kept for anyone maintaining an independent fork under [CC0 1.0](LICENSE). See [MAINTAINERS.md](MAINTAINERS.md#lifecycle).
+
 This is a **data-driven, verifiable catalog**. The `README.md`, `README.ko.md`, and `catalog.json` files are **generated** — never edit them by hand. You edit the data under `data/`, run the build, and commit the result.
 
 ## Repository layout
@@ -68,4 +71,8 @@ Optional but encouraged: `description_ko`, `interfaces`, `capabilities`, `auth`,
 - If a resource can place orders or move funds (R2/R3), the description must say so plainly. Do not bury withdrawal capability.
 - MCP servers and tools that return external text are **read-only ≠ trusted** — flag that downstream content is untrusted input.
 
-Open an issue first if you're unsure whether something fits.
+*(Maintenance ended in December 2026; this repository no longer accepts issues or pull requests.)*
+
+---
+
+Authoring: **AI-assisted · human-reviewed** (December 2026 contribution-closure notice only) · [AI-Generated Content Labelling Policy v1.0](https://github.com/mossland/Disclosure-and-Materials/blob/main/disclosures/2026/2026-09-16_ai-content-labelling-policy.md)

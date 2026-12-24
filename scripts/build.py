@@ -20,6 +20,10 @@ ROOT = Path(__file__).resolve().parent.parent
 RESOURCE_DIR = ROOT / "data" / "resources"
 CATEGORIES_FILE = ROOT / "data" / "categories.yaml"
 VERSION = "0.2.0"
+POLICY_URL = (
+    "https://github.com/mossland/Disclosure-and-Materials/blob/main/"
+    "disclosures/2026/2026-09-16_ai-content-labelling-policy.md"
+)
 
 RISK_LABEL = {
     "R0": "R0 · public-read",
@@ -185,24 +189,34 @@ def build_readme(resources, categories, today: str, ko: bool) -> str:
 
     badges = (
         '<!-- opendevs-badges:start -->\n'
+        '[![Lifecycle: Archive](https://img.shields.io/badge/Lifecycle-Archive-6b7280?style=flat)](MAINTAINERS.md#lifecycle)\n'
         '[![CI](https://github.com/MosslandOpenDevs/awesome-korean-crypto-ai/actions/workflows/quality.yml/badge.svg)](https://github.com/MosslandOpenDevs/awesome-korean-crypto-ai/actions/workflows/quality.yml)\n'
         '[![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-64748b?style=flat)](LICENSE)\n'
         '<!-- opendevs-badges:end -->\n'
         '\n'
-        '[![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)\n'
-        '[![health](https://github.com/MosslandOpenDevs/awesome-korean-crypto-ai/actions/workflows/health.yml/badge.svg)](https://github.com/MosslandOpenDevs/awesome-korean-crypto-ai/actions/workflows/health.yml)'
+        '[![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)'
     )
+
+    total_entries = len(resources)
 
     if ko:
         L.append("# Awesome Korean Crypto × AI")
         L.append("")
         L.append(badges)
         L.append("")
+        L.append("> [!NOTE]")
+        L.append(
+            f"> **유지보수 종료 (2026년 12월).** 이 카탈로그는 최종 참고 스냅샷으로 보존하며 더 이상 추가나 수정 요청을 받지 않습니다. "
+            f"전체 {total_entries}개 항목의 최종 검증일은 모두 `{today}`로 기록되어 있으며(`v{VERSION}` 이후 카탈로그 데이터 변경 없음), "
+            f"이후 링크나 프로젝트 상태가 달라졌을 수 있으니 이용 전 각 리소스를 직접 확인해 주세요. "
+            f"자세한 내용은 [MAINTAINERS.md](MAINTAINERS.md#lifecycle)를 참고하세요."
+        )
+        L.append("")
         L.append("> 한국 암호화폐 × AI 리소스를 **검증 가능한** 형태로 모은 카탈로그 — LLM과 에이전트가 바로 연결할 수 있는 채널·도구·MCP 서버·데이터셋·매크로 피드·애그리게이터.")
         L.append("")
         L.append("한국 암호화폐 시장은 (KOSPI ↔ BTC, 김치 프리미엄, BOK·KOSIS 매크로 피드, 거대한 유튜브·텔레그램 생태계 등) 고유의 리듬을 갖지만 영어권 도구와 LLM에는 거의 보이지 않습니다. 이 목록은 그 격차를 메우는 리소스를 정리합니다. 모든 항목은 사실 확인을 거쳐 검증 날짜와 근거 링크를 달고, 실행 **위험 등급**(R0–R3)으로 분류되어 — 에이전트가 라이브 키에 연결하기 전에 각 리소스가 무엇을 *할 수 있는지* 알 수 있습니다.")
         L.append("")
-        L.append(f"이 목록은 일부 항목을 직접 발행하기도 하는 [Mossland](https://moss.land) 생태계가 관리합니다. 해당 항목은 `maintainer`로 표시하고 투명성을 위해 [이해관계 공개](#{disc_anchor}) 섹션에 모았습니다.")
+        L.append(f"이 목록은 일부 항목을 직접 발행하기도 하는 [Mossland](https://moss.land) 생태계가 관리했습니다. 해당 항목은 `maintainer`로 표시하고 투명성을 위해 [이해관계 공개](#{disc_anchor}) 섹션에 모았습니다.")
         L.append("")
         L.append("[English](README.md) · 이 파일은 `data/`에서 자동 생성됩니다. 직접 수정하지 마세요.")
         L.append("")
@@ -212,11 +226,19 @@ def build_readme(resources, categories, today: str, ko: bool) -> str:
         L.append("")
         L.append(badges)
         L.append("")
+        L.append("> [!NOTE]")
+        L.append(
+            f"> **Maintenance ended (December 2026).** This catalog is preserved as a final reference snapshot and no longer accepts additions or updates. "
+            f"All {total_entries} entries record `{today}` as their last verification date (catalog data unchanged since `v{VERSION}`), "
+            f"so links and project status may have changed since — check each resource independently before use. "
+            f"See [MAINTAINERS.md](MAINTAINERS.md#lifecycle)."
+        )
+        L.append("")
         L.append("> A **verifiable** catalog of Korean crypto × AI resources — channels, tools, MCP servers, datasets, macro feeds, and aggregators that LLMs and agents can plug into.")
         L.append("")
         L.append("The Korean crypto market has its own cadence (KOSPI ↔ BTC, the kimchi premium, BOK/KOSIS macro feeds, a large YouTube + Telegram ecosystem) but is largely invisible to English-language tools and LLMs. This list maps the resources that close that gap. Every entry is fact-checked, carries a verification date and evidence links, and is tagged with an execution **risk class** (R0–R3) so an agent knows what a resource can *do* before it touches a live key.")
         L.append("")
-        L.append(f"Maintained by the [Mossland](https://moss.land) ecosystem, which also publishes some of the listed resources — those are marked `maintainer` and collected under [Disclosures](#{disc_anchor}) for transparency.")
+        L.append(f"Previously maintained by the [Mossland](https://moss.land) ecosystem, which also publishes some of the listed resources — those are marked `maintainer` and collected under [Disclosures](#{disc_anchor}) for transparency.")
         L.append("")
         L.append("[한국어](README.ko.md) · This file is generated from `data/` — do not edit by hand.")
         L.append("")
@@ -297,21 +319,37 @@ def build_readme(resources, categories, today: str, ko: bool) -> str:
     if ko:
         L.append("## Contributing")
         L.append("")
-        L.append("항목은 `data/resources/`에 리소스당 YAML 파일 하나로 추가합니다. 형식과 규칙은 [CONTRIBUTING.md](CONTRIBUTING.md)를 참고하세요. "
-                 "모든 항목에는 근거 URL과 검증 날짜가 필요하며, CI가 스키마·중복·생성 결과를 검사합니다.")
+        L.append("기여 접수가 종료되어 이슈와 PR은 더 이상 검토하지 않습니다. 카탈로그 메타데이터는 [CC0 1.0](LICENSE)로 배포되므로 독립적으로 포크하여 유지보수할 수 있습니다. "
+                 "데이터 구조와 빌드 방법은 [CONTRIBUTING.md](CONTRIBUTING.md)를 참고하세요.")
         L.append("")
         L.append("## License")
         L.append("")
         L.append("카탈로그 메타데이터는 [CC0 1.0](LICENSE)로 배포됩니다. **CC0는 이 목록의 메타데이터에만 적용되며, 링크된 외부 콘텐츠·소프트웨어·데이터에는 적용되지 않습니다** — 각 리소스의 라이선스·약관을 따르세요.")
+        L.append("")
+        L.append("---")
+        L.append("")
+        L.append(
+            f"작성 방식: **AI 보조 · 사람 검토** "
+            f"(2026년 12월 유지보수 종료 편집에 한함 · 카탈로그 항목은 재검증하지 않음) · "
+            f"[AI 생성 콘텐츠 표시 정책 v1.0]({POLICY_URL})"
+        )
     else:
         L.append("## Contributing")
         L.append("")
-        L.append("Add a resource as one YAML file under `data/resources/`. See [CONTRIBUTING.md](CONTRIBUTING.md) for the format and rules. "
-                 "Every entry needs evidence URLs and a verification date; CI checks schema, duplicates, and generated-output drift.")
+        L.append("Contributions are closed; issues and pull requests are no longer reviewed. Because the catalog metadata is released under [CC0 1.0](LICENSE), you are welcome to fork and maintain it independently. "
+                 "See [CONTRIBUTING.md](CONTRIBUTING.md) for the data layout and build steps.")
         L.append("")
         L.append("## License")
         L.append("")
         L.append("The catalog metadata is released under [CC0 1.0](LICENSE). **CC0 covers only this list's metadata, not the linked external content, software, or data** — each resource is governed by its own license and terms.")
+        L.append("")
+        L.append("---")
+        L.append("")
+        L.append(
+            f"Authoring: **AI-assisted · human-reviewed** "
+            f"(December 2026 maintenance-closure edits only; catalog entries were not re-verified) · "
+            f"[AI-Generated Content Labelling Policy v1.0]({POLICY_URL})"
+        )
     L.append("")
     return "\n".join(L)
 
